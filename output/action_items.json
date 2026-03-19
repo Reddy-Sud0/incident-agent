@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ACT-001",
+    "title": "Add database index on transactions table",
+    "description": "The missing index on the transactions table for the new analytics endpoint caused full table scans. Add index immediately as a hotfix.",
+    "priority": "P0",
+    "owner": "raj.m",
+    "due_within": "4h",
+    "evidence_ref": "chat.txt:L7, logs/payments.log:L15"
+  },
+  {
+    "id": "ACT-002",
+    "title": "Review query performance requirements for deployments",
+    "description": "The v2.9.0 deploy introduced an expensive query without indexes. Establish a mandatory query plan review in the CI/CD pipeline.",
+    "priority": "P1",
+    "owner": "priya.k",
+    "due_within": "7d",
+    "evidence_ref": "chat.txt:L9, chat.txt:L10"
+  },
+  {
+    "id": "ACT-003",
+    "title": "Increase Database Connection Pool Buffer",
+    "description": "The connection pool was starved instantly without providing time to react. Analyze scaling the pool limit beyond 100/100.",
+    "priority": "P2",
+    "owner": "raj.m",
+    "due_within": "14d",
+    "evidence_ref": "alerts.json:ALT-003, logs/payments.log:L18"
+  },
+  {
+    "id": "ACT-004",
+    "title": "Optimize Gateway Load Shedding Configuration",
+    "description": "The gateway reached 38% error rates before load shedding fully mitigated the downstream pressure. Review shedding aggressiveness.",
+    "priority": "P2",
+    "owner": "priya.k",
+    "due_within": "14d",
+    "evidence_ref": "logs/gateway.log:L12, alerts.json:ALT-005"
+  },
+  {
+    "id": "ACT-005",
+    "title": "Refine Auth Service Circuit Breaker Settings",
+    "description": "Auth token validation timed out because the breaker tripped slightly late. Lower timeout threshold on downstream calls to payments.",
+    "priority": "P1",
+    "owner": "marcus.t",
+    "due_within": "7d",
+    "evidence_ref": "alerts.json:ALT-006, logs/auth.log:L9"
+  },
+  {
+    "id": "ACT-006",
+    "title": "Conduct Incident Postmortem",
+    "description": "A SEV1 postmortem must be conducted reviewing the deployment issue and how approx 1,847 transactions failed.",
+    "priority": "P0",
+    "owner": "marcus.t",
+    "due_within": "24h",
+    "evidence_ref": "chat.txt:L14, runbook.md:L28"
+  }
+]

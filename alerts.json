@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ALT-001",
+    "timestamp": "2026-01-17T10:38:00Z",
+    "severity": "SEV3",
+    "service": "gateway",
+    "message": "Elevated 5xx rate: 2.3% (threshold 1%)",
+    "alert_rule": "error_rate_threshold",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-002",
+    "timestamp": "2026-01-17T10:41:00Z",
+    "severity": "SEV2",
+    "service": "payments",
+    "message": "DB connection pool at 89% capacity",
+    "alert_rule": "connection_pool_high",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-003",
+    "timestamp": "2026-01-17T10:43:00Z",
+    "severity": "SEV2",
+    "service": "payments",
+    "message": "DB connection pool EXHAUSTED - all 100 connections used",
+    "alert_rule": "connection_pool_exhausted",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-004",
+    "timestamp": "2026-01-17T10:44:00Z",
+    "severity": "SEV1",
+    "service": "payments",
+    "message": "Payment processing failure rate > 50%",
+    "alert_rule": "payment_failure_rate",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-005",
+    "timestamp": "2026-01-17T10:45:00Z",
+    "severity": "SEV1",
+    "service": "gateway",
+    "message": "API gateway error rate 38% - circuit breaker OPEN",
+    "alert_rule": "gateway_circuit_breaker",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-006",
+    "timestamp": "2026-01-17T10:46:00Z",
+    "severity": "SEV1",
+    "service": "auth",
+    "message": "Auth token validation failures spiking - dependency timeout",
+    "alert_rule": "auth_token_validation_failure",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-007",
+    "timestamp": "2026-01-17T10:47:00Z",
+    "severity": "SEV1",
+    "service": "payments",
+    "message": "P99 latency 4200ms (SLA: 500ms)",
+    "alert_rule": "p99_latency_breach",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-008",
+    "timestamp": "2026-01-17T10:52:00Z",
+    "severity": "SEV2",
+    "service": "database",
+    "message": "Slow query alert: avg query time 8400ms",
+    "alert_rule": "slow_query",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-009",
+    "timestamp": "2026-01-17T10:58:00Z",
+    "severity": "SEV2",
+    "service": "database",
+    "message": "Replica lag 47 seconds - replication stalled",
+    "alert_rule": "replica_lag",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-010",
+    "timestamp": "2026-01-17T11:05:00Z",
+    "severity": "SEV2",
+    "service": "payments",
+    "message": "Connection pool recovering: 71% capacity",
+    "alert_rule": "connection_pool_recovery",
+    "triggered_by": "prometheus"
+  },
+  {
+    "id": "ALT-011",
+    "timestamp": "2026-01-17T11:12:00Z",
+    "severity": "SEV1",
+    "service": "payments",
+    "message": "Deployment rollback initiated by on-call engineer",
+    "alert_rule": "deployment_rollback",
+    "triggered_by": "pagerduty"
+  },
+  {
+    "id": "ALT-012",
+    "timestamp": "2026-01-17T11:28:00Z",
+    "severity": "SEV3",
+    "service": "gateway",
+    "message": "Error rate returning to baseline: 0.8%",
+    "alert_rule": "error_rate_recovery",
+    "triggered_by": "prometheus"
+  }
+]

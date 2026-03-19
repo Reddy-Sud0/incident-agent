@@ -1,0 +1,28 @@
+[10:22:30Z] INFO Request handled
+[10:25:00Z] INFO Request handled
+[10:27:30Z] INFO Request handled
+[10:30:00Z] INFO Request handled
+[10:38:22Z] WARN  5xx error rate rising: 2.3% (1min avg)
+[10:35:00Z] INFO Request handled
+[10:37:30Z] INFO Request handled
+[10:43:44Z] ERROR Upstream payments timeout: /api/v1/checkout (504)
+[10:42:30Z] INFO Request handled
+[10:44:59Z] ERROR Upstream payments timeout: /api/v1/payment-status (504)
+[10:47:30Z] INFO Request handled
+[10:45:11Z] ERROR Circuit breaker OPEN: payments cluster — error_rate=38.1%
+[10:52:30Z] INFO Request handled
+[10:46:07Z] ERROR Upstream auth timeout: /api/v1/validate-token (504)
+[10:57:30Z] INFO Request handled
+[11:00:00Z] INFO Request handled
+[10:48:33Z] WARN  Shedding 40% of incoming traffic (load shedding active)
+[11:05:00Z] INFO Request handled
+[11:07:30Z] INFO Request handled
+[10:58:12Z] INFO  Load shedding reduced to 15%
+[11:12:30Z] INFO Request handled
+[11:15:00Z] INFO Request handled
+[11:17:30Z] INFO Request handled
+[11:15:44Z] INFO  Circuit breaker HALF-OPEN for payments
+[11:22:30Z] INFO Request handled
+[11:25:00Z] INFO Request handled
+[11:28:55Z] INFO  All circuit breakers CLOSED — normal operation resumed
+[11:30:00Z] INFO Request handled

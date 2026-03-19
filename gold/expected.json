@@ -1,0 +1,66 @@
+{
+  "incident_id": "INC-4421",
+  "expected_impacted_services": ["payments", "gateway", "auth", "database"],
+  "expected_severity": "SEV1",
+  "expected_start_time": "2026-01-17T10:38:00Z",
+  "start_time_tolerance_minutes": 3,
+  "expected_root_cause": "DB connection pool exhausted due to unindexed full table scan query introduced in deployment v2.9.0 at 10:22Z",
+  "root_cause_keywords": [
+    "connection pool", "exhausted", "full table scan", 
+    "missing index", "v2.9.0", "analytics"
+  ],
+  "expected_timeline_anchors": [
+    {
+      "timestamp": "2026-01-17T10:38:00Z",
+      "description_contains": ["gateway", "5xx", "error"],
+      "evidence_source": "gateway.log"
+    },
+    {
+      "timestamp": "2026-01-17T10:41:00Z", 
+      "description_contains": ["connection pool", "89%"],
+      "evidence_source": "payments.log"
+    },
+    {
+      "timestamp": "2026-01-17T10:43:00Z",
+      "description_contains": ["pool exhausted", "100/100"],
+      "evidence_source": "payments.log"
+    },
+    {
+      "timestamp": "2026-01-17T10:44:00Z",
+      "description_contains": ["payment", "failed", "50%"],
+      "evidence_source": "alerts.json"
+    },
+    {
+      "timestamp": "2026-01-17T10:46:00Z",
+      "description_contains": ["auth", "circuit breaker", "timeout"],
+      "evidence_source": "auth.log"
+    },
+    {
+      "timestamp": "2026-01-17T10:48:00Z",
+      "description_contains": ["raj", "table scan", "index"],
+      "evidence_source": "chat.txt"
+    },
+    {
+      "timestamp": "2026-01-17T10:52:00Z",
+      "description_contains": ["rollback"],
+      "evidence_source": "chat.txt"
+    },
+    {
+      "timestamp": "2026-01-17T11:05:00Z",
+      "description_contains": ["pool", "recovering"],
+      "evidence_source": "payments.log"
+    },
+    {
+      "timestamp": "2026-01-17T11:12:00Z",
+      "description_contains": ["rollback", "v2.8.1"],
+      "evidence_source": "payments.log"
+    },
+    {
+      "timestamp": "2026-01-17T11:28:00Z",
+      "description_contains": ["baseline", "resolved"],
+      "evidence_source": "gateway.log"
+    }
+  ],
+  "expected_action_items_min": 4,
+  "expected_evidence_coverage_min_pct": 80
+}

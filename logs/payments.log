@@ -1,0 +1,35 @@
+[10:22:00Z] INFO Normal operations
+[10:24:00Z] INFO Normal operations
+[10:26:00Z] INFO Normal operations
+[10:28:00Z] INFO Normal operations
+[10:30:00Z] INFO Normal operations
+[10:32:00Z] INFO Normal operations
+[10:34:00Z] INFO Normal operations
+[10:38:14Z] WARN  DB connection pool usage: 78/100 (78%)
+[10:38:00Z] INFO Normal operations
+[10:40:00Z] INFO Normal operations
+[10:42:00Z] INFO Normal operations
+[10:41:02Z] WARN  DB connection pool usage: 89/100 (89%)
+[10:46:00Z] INFO Normal operations
+[10:48:00Z] INFO Normal operations
+[10:42:47Z] ERROR Slow query detected: SELECT * FROM transactions took 3240ms (query_id=q7f2a)
+[10:52:00Z] INFO Normal operations
+[10:54:00Z] INFO Normal operations
+[10:43:11Z] ERROR DB connection pool EXHAUSTED: 100/100 connections in use
+[10:43:15Z] ERROR Failed to acquire DB connection after 30s timeout (request_id=r8821)
+[11:00:00Z] INFO Normal operations
+[10:44:03Z] ERROR Payment processing FAILED: order_id=ORD-99182, reason=db_timeout
+[10:44:08Z] ERROR Payment processing FAILED: order_id=ORD-99183, reason=db_timeout
+[11:06:00Z] INFO Normal operations
+[11:08:00Z] INFO Normal operations
+[10:47:19Z] ERROR P99 latency breach: 4200ms (SLA threshold: 500ms)
+[11:12:00Z] INFO Normal operations
+[11:14:00Z] INFO Normal operations
+[10:52:44Z] ERROR Dependency health check FAILED: database unreachable
+[11:18:00Z] INFO Normal operations
+[11:20:00Z] INFO Normal operations
+[11:05:22Z] INFO  DB connection pool recovering: 71/100 connections
+[11:24:00Z] INFO Normal operations
+[11:12:07Z] INFO  Rollback initiated: reverting to deployment v2.8.1 from v2.9.0
+[11:28:00Z] INFO Normal operations
+[11:28:44Z] INFO  Service healthy: latency p99=92ms, error_rate=0.09%

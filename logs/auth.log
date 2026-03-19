@@ -1,0 +1,25 @@
+[10:23:00Z] INFO Auth check OK
+[10:26:00Z] INFO Auth check OK
+[10:29:00Z] INFO Auth check OK
+[10:32:00Z] INFO Auth check OK
+[10:35:00Z] INFO Auth check OK
+[10:44:51Z] WARN  Upstream payments service response time degraded: 1840ms
+[10:41:00Z] INFO Auth check OK
+[10:44:00Z] INFO Auth check OK
+[10:46:03Z] ERROR Token validation timeout: payments service unreachable (timeout=5000ms)
+[10:50:00Z] INFO Auth check OK
+[10:46:18Z] ERROR Token validation FAILED for user_id=u77421: upstream_timeout
+[10:56:00Z] INFO Auth check OK
+[10:47:02Z] ERROR Circuit breaker OPEN for payments dependency
+[11:02:00Z] INFO Auth check OK
+[11:05:00Z] INFO Auth check OK
+[10:52:31Z] WARN  Retrying token validation with fallback cache
+[11:11:00Z] INFO Auth check OK
+[11:14:00Z] INFO Auth check OK
+[11:08:14Z] INFO  Circuit breaker HALF-OPEN: testing payments connectivity
+[11:20:00Z] INFO Auth check OK
+[11:23:00Z] INFO Auth check OK
+[11:14:33Z] INFO  Circuit breaker CLOSED: payments service recovered
+[11:29:00Z] INFO Auth check OK
+[11:28:11Z] INFO  Auth service fully operational
+[11:35:00Z] INFO Auth check OK
